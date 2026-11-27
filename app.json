@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "D11 STOCK",
+    "slug": "d11-stock",
+    "scheme": "d11stock",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.d11stock.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "D11 STOCK 使用相机扫描商品条码和拍摄商品照片。",
+        "NSPhotoLibraryUsageDescription": "D11 STOCK 需要访问照片以选择商品图片。",
+        "NSPhotoLibraryAddUsageDescription": "D11 STOCK 需要保存商品图片。"
+      }
+    },
+    "android": {
+      "package": "com.d11stock.mobile",
+      "permissions": [
+        "CAMERA"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#2878F0"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "允许 D11 STOCK 使用相机扫描商品条码。"
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "允许 D11 STOCK 选择商品图片。"
+        }
+      ],
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": false
+        }
+      ],
+      "expo-router"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
+    }
+  }
+}
